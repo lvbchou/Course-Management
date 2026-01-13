@@ -78,7 +78,7 @@ export default function About() {
         <div className="mt-8 rounded-2xl border bg-white p-6 text-left shadow-sm">
           <div className="mb-3 flex items-center gap-2">
             <FontAwesomeIcon icon={faCircleCheck} className="text-primary-600" />
-            <h3 className="text-lg font-extrabold text-slate-900">Tính năng chính</h3>
+            <h3 className="text-lg font-extrabold text-slate-900">Main function</h3>
           </div>
 
           <ul className="list-disc space-y-2 pl-5 text-sm text-slate-700">
